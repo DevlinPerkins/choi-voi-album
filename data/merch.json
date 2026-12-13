@@ -1,0 +1,62 @@
+{
+  "_ghi_chu": "Dữ liệu khởi tạo (chỉ dùng lần đầu). Tên album lấy từ tên Project/tên file bandana; tên nghệ sĩ để trống vì chưa được cung cấp.",
+  "album": {
+    "title": "Chơi vơi",
+    "artist": "",
+    "description": "",
+    "plannedTracks": 26
+  },
+  "categories": [
+    "Badge", "Bandana", "Bookmark", "CD", "Cốc giữ nhiệt", "Keyring", "Lanyard", "Sticker", "Túi tote"
+  ],
+  "merch": [
+    {
+      "id": "m-badge-1",
+      "category": "Badge",
+      "name": "Badge 1",
+      "description": "",
+      "images": ["static:assets/merch/badge-1.webp"],
+      "visible": true
+    },
+    {
+      "id": "m-bandana-1",
+      "category": "Bandana",
+      "name": "Bandana Chơi vơi (55×55 cm)",
+      "description": "Bandana in 55×55 cm.",
+      "images": ["static:assets/merch/bandana-1.webp", "static:assets/merch/bandana-2.webp"],
+      "visible": true
+    },
+    {
+      "id": "m-bookmark-1",
+      "category": "Bookmark",
+      "name": "Bookmark 1",
+      "description": "",
+      "images": ["static:assets/merch/bookmark-1.webp"],
+      "visible": true
+    },
+    {
+      "id": "m-bookmark-2",
+      "category": "Bookmark",
+      "name": "Bookmark 2",
+      "description": "",
+      "images": ["static:assets/merch/bookmark-2.webp"],
+      "visible": true
+    },
+    {
+      "id": "m-bookmark-3",
+      "category": "Bookmark",
+      "name": "Bookmark 3",
+      "description": "",
+      "images": ["static:assets/merch/bookmark-3.webp"],
+      "visible": true
+    },
+    {
+      "id": "m-bookmark-4",
+      "category": "Bookmark",
+      "name": "Bookmark 4",
+      "description": "",
+      "images": ["static:assets/merch/bookmark-4.webp"],
+      "visible": true
+    }
+  ]
+}

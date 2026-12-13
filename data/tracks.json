@@ -1,0 +1,285 @@
+{
+  "album": {
+    "title": "Chơi vơi",
+    "artist": "",
+    "description": "",
+    "plannedTracks": 26
+  },
+  "tracks": [
+    {
+      "id": "nang",
+      "title": "Nàng",
+      "src": "assets/audio/nang.mp3",
+      "duration": 257.2,
+      "color": "#4d7cff",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "an-tinh",
+      "title": "Ân tình",
+      "src": null,
+      "duration": 0,
+      "color": "#ff5fb7",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "dieu-anh-xung-ve",
+      "title": "Điều anh xứng về",
+      "src": "assets/audio/dieu-anh-xung-ve.mp3",
+      "duration": 252.4,
+      "color": "#2bb3ff",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "choi-voi",
+      "title": "Chơi vơi",
+      "src": "assets/audio/choi-voi.mp3",
+      "duration": 282.6,
+      "color": "#ff8fcf",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "hoang-hon-trong-anh",
+      "title": "Hoàng hôn trong anh",
+      "src": null,
+      "duration": 0,
+      "color": "#7aa2ff",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "let-me-know",
+      "title": "Let me know",
+      "src": "assets/audio/let-me-know.mp3",
+      "duration": 232.8,
+      "color": "#4d7cff",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "mot-phep-nhiem-mau",
+      "title": "Một phép nhiệm màu",
+      "src": "assets/audio/mot-phep-nhiem-mau.mp3",
+      "duration": 222.2,
+      "color": "#ff5fb7",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "tinh-dau",
+      "title": "Tình đầu",
+      "src": null,
+      "duration": 0,
+      "color": "#2bb3ff",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "tinh-yeu-cua-nhung-dua-tre",
+      "title": "Tình yêu của những đứa trẻ",
+      "src": "assets/audio/tinh-yeu-cua-nhung-dua-tre.mp3",
+      "duration": 293.5,
+      "color": "#ff8fcf",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "trong-may-nhin-troi",
+      "title": "Trông mây nhìn trời",
+      "src": "assets/audio/trong-may-nhin-troi.mp3",
+      "duration": 189.4,
+      "color": "#7aa2ff",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "thanh-xuan-noi-em",
+      "title": "Thanh xuân nơi em",
+      "src": "assets/audio/thanh-xuan-noi-em.mp3",
+      "duration": 232.4,
+      "color": "#4d7cff",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "vai-ba-dong-tin-nhan",
+      "title": "Vài ba dòng tin nhắn",
+      "src": null,
+      "duration": 0,
+      "color": "#ff5fb7",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "not-nhac-buon",
+      "title": "Nốt nhạc buồn",
+      "src": null,
+      "duration": 0,
+      "color": "#2bb3ff",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "dong-tinh-yeu",
+      "title": "Dòng tình yêu",
+      "src": null,
+      "duration": 0,
+      "color": "#ff8fcf",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "han-ta",
+      "title": "Hắn ta",
+      "src": null,
+      "duration": 0,
+      "color": "#7aa2ff",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "ke-khau-noi-buon",
+      "title": "Kẻ khâu nỗi buồn",
+      "src": "assets/audio/ke-khau-noi-buon.mp3",
+      "duration": 98.2,
+      "color": "#4d7cff",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "bau-ban-cua-trang",
+      "title": "Bầu bạn của trăng",
+      "src": null,
+      "duration": 0,
+      "color": "#ff5fb7",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "mot-ke-yeu-em",
+      "title": "Một kẻ yêu em",
+      "src": null,
+      "duration": 0,
+      "color": "#2bb3ff",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "tinh-yeu-mot-coi",
+      "title": "Tình yêu một cõi",
+      "src": "assets/audio/tinh-yeu-mot-coi.mp3",
+      "duration": 280.0,
+      "color": "#ff8fcf",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "tu-ay",
+      "title": "Từ ấy",
+      "src": "assets/audio/tu-ay.mp3",
+      "duration": 185.0,
+      "color": "#7aa2ff",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "chill-with-luv",
+      "title": "Chill with luv",
+      "src": "assets/audio/chill-with-luv.mp3",
+      "duration": 186.4,
+      "color": "#4d7cff",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "truoc-khi-hoang-hon-xuong",
+      "title": "Trước khi hoàng hôn xuống",
+      "src": "assets/audio/truoc-khi-hoang-hon-xuong.mp3",
+      "duration": 238.6,
+      "color": "#ff5fb7",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "nan-tuong-tu",
+      "title": "Nạn tương tư",
+      "src": null,
+      "duration": 0,
+      "color": "#2bb3ff",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "dong-sang",
+      "title": "Đông sang",
+      "src": "assets/audio/dong-sang.mp3",
+      "duration": 279.9,
+      "color": "#ff8fcf",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    },
+    {
+      "id": "mot-lan-sau-cuoi",
+      "title": "Một lần sau cuối",
+      "src": "assets/audio/mot-lan-sau-cuoi.mp3",
+      "duration": 258.7,
+      "color": "#7aa2ff",
+      "featured": false,
+      "art": null,
+      "lyrics": "",
+      "story": ""
+    }
+  ]
+}
